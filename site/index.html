@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="assets/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nexvo — Bulk work, processed by AI. Custom AI automation built for scale." />
+    <title>Nexvo — Bulk work, intelligently processed</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <canvas class="bg-canvas" id="bgCanvas" aria-hidden="true"></canvas>
+    <div class="bg-canvas__dimmer" aria-hidden="true"></div>
+    <div class="ambient-glow"></div>
+    <div class="grain"></div>
+
+    <header class="nav">
+      <a class="nav__brand" href="#top">
+        <img src="assets/logo.png" alt="Nexvo" />
+        <span>NEXVO</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#how">How it works</a>
+        <a href="#services">Services</a>
+        <a href="#stack">Stack</a>
+        <a href="#founders">Founders</a>
+      </nav>
+      <a class="btn btn--primary" href="#cta">Start a project</a>
+    </header>
+
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero__bg">
+          <div class="hero__ring hero__ring--1"></div>
+          <div class="hero__ring hero__ring--2"></div>
+          <div class="hero__ring hero__ring--3"></div>
+        </div>
+        <div class="hero__inner">
+          <div class="eyebrow">— AI Automation, At Scale</div>
+          <h1 class="hero__title">
+            <span>Bulk in.</span>
+            <span class="hero__title--accent">Intelligence out.</span>
+          </h1>
+          <p class="hero__sub">
+            Nexvo turns thousands of files, records, and tasks into clean,
+            structured output — powered by frontier AI and custom automation
+            pipelines built for your workflow.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#cta">Start a project →</a>
+            <a class="btn btn--ghost" href="#how">See how it works</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat"><span class="stat__num" data-count="2.4">0</span><span class="stat__suffix">M+</span><span class="stat__label">Items processed</span></div>
+            <div class="stat"><span class="stat__num" data-count="99.6">0</span><span class="stat__suffix">%</span><span class="stat__label">Accuracy rate</span></div>
+            <div class="stat"><span class="stat__num" data-count="24">0</span><span class="stat__suffix">/7</span><span class="stat__label">Pipeline uptime</span></div>
+          </div>
+        </div>
+        <div class="hero__orb">
+          <img src="assets/orb.png" alt="" class="hero__orb-img" />
+          <div class="hero__orb-halo"></div>
+        </div>
+      </section>
+
+      <!-- HOW IT WORKS -->
+      <section class="section how" id="how">
+        <div class="section__head">
+          <div class="eyebrow">— How it works</div>
+          <h2>Three steps from raw work to processed output.</h2>
+        </div>
+        <div class="how__grid">
+          <article class="how__card" data-reveal>
+            <div class="how__num">01</div>
+            <h3>Submit in bulk</h3>
+            <p>Drop in CSVs, PDFs, images, transcripts, or live feeds. We accept any volume — from a thousand records to millions.</p>
+          </article>
+          <article class="how__card" data-reveal>
+            <div class="how__num">02</div>
+            <h3>AI processes each item</h3>
+            <p>Our pipelines route every item through the right model — extraction, classification, generation, scoring, summarization — with human checkpoints where it matters.</p>
+          </article>
+          <article class="how__card" data-reveal>
+            <div class="how__num">03</div>
+            <h3>Get structured output</h3>
+            <p>Receive results as a clean dataset, an API feed, or a plug-in to your existing tools. Audit-ready, fully traceable, ready to use.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section services" id="services">
+        <div class="section__head">
+          <div class="eyebrow">— What we do</div>
+          <h2>Two ways to put AI to work.</h2>
+        </div>
+        <div class="services__grid">
+          <article class="service-card" data-reveal>
+            <div class="service-card__tag">Service 01</div>
+            <h3>Bulk AI Processing</h3>
+            <p class="service-card__desc">
+              Send us your backlog. We run it through tuned AI pipelines and
+              return clean, structured results — fast.
+            </p>
+            <ul class="service-card__list">
+              <li>Document parsing &amp; data extraction</li>
+              <li>Classification, tagging, enrichment</li>
+              <li>Transcription &amp; summarization at scale</li>
+              <li>Image &amp; video annotation</li>
+              <li>Quality scoring &amp; moderation</li>
+            </ul>
+            <div class="service-card__foot">Per-item pricing · Volume discounts · SLA-backed</div>
+          </article>
+          <article class="service-card service-card--alt" data-reveal>
+            <div class="service-card__tag">Service 02</div>
+            <h3>Custom AI Automation</h3>
+            <p class="service-card__desc">
+              Bespoke pipelines built around your stack — agents, workflows,
+              and integrations that run themselves.
+            </p>
+            <ul class="service-card__list">
+              <li>Multi-step agent workflows</li>
+              <li>n8n, Zapier, and Make orchestration</li>
+              <li>Custom model fine-tuning &amp; prompts</li>
+              <li>API integrations &amp; webhooks</li>
+              <li>Internal tool &amp; dashboard builds</li>
+            </ul>
+            <div class="service-card__foot">Fixed-scope projects · Retainer engagements</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- STACK MARQUEE -->
+      <section class="stack" id="stack">
+        <div class="section__head section__head--center">
+          <div class="eyebrow">— Built on</div>
+          <h2>The tools we orchestrate.</h2>
+        </div>
+        <div class="marquee">
+          <div class="marquee__track">
+            <span>OpenAI</span><span>Anthropic</span><span>Claude</span><span>GPT-4</span><span>n8n</span><span>Zapier</span><span>Make</span><span>LangChain</span><span>Pinecone</span><span>Supabase</span><span>Vercel</span><span>Notion</span>
+            <span>OpenAI</span><span>Anthropic</span><span>Claude</span><span>GPT-4</span><span>n8n</span><span>Zapier</span><span>Make</span><span>LangChain</span><span>Pinecone</span><span>Supabase</span><span>Vercel</span><span>Notion</span>
+          </div>
+        </div>
+        <div class="marquee marquee--reverse">
+          <div class="marquee__track">
+            <span>AWS</span><span>Google Cloud</span><span>Azure</span><span>Whisper</span><span>Stability</span><span>Hugging Face</span><span>Replicate</span><span>Stripe</span><span>Slack</span><span>Airtable</span><span>HubSpot</span><span>Salesforce</span>
+            <span>AWS</span><span>Google Cloud</span><span>Azure</span><span>Whisper</span><span>Stability</span><span>Hugging Face</span><span>Replicate</span><span>Stripe</span><span>Slack</span><span>Airtable</span><span>HubSpot</span><span>Salesforce</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOUNDERS -->
+      <section class="section founders" id="founders">
+        <div class="section__head">
+          <div class="eyebrow">— Founders</div>
+          <h2>Built by operators, not just engineers.</h2>
+          <p class="section__lede">
+            Nexvo was started by two operators obsessed with one question:
+            how do we make AI deliver work — reliably, at volume?
+          </p>
+        </div>
+        <div class="founders__grid">
+          <article class="founder" data-reveal>
+            <div class="founder__photo">
+              <img src="assets/sherilyn.png" alt="Sherilyn Quitoriano" />
+              <div class="founder__glow"></div>
+            </div>
+            <div class="founder__body">
+              <div class="founder__name">Sherilyn Quitoriano</div>
+              <div class="founder__role">Co-Founder</div>
+              <p>
+                Leads operations and client delivery. Builds the systems that
+                turn ambiguous bulk work into repeatable AI pipelines.
+              </p>
+            </div>
+          </article>
+          <article class="founder" data-reveal>
+            <div class="founder__photo">
+              <img src="assets/gemalyn.png" alt="Gemalyn Genovaña" />
+              <div class="founder__glow"></div>
+            </div>
+            <div class="founder__body">
+              <div class="founder__name">Gemalyn Genovaña</div>
+              <div class="founder__role">Co-Founder</div>
+              <p>
+                Leads automation engineering. Designs the agent workflows and
+                custom tooling that make Nexvo's pipelines run themselves.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FINAL CTA -->
+      <section class="cta" id="cta">
+        <div class="cta__orb">
+          <img src="assets/orb.png" alt="" />
+        </div>
+        <div class="cta__inner">
+          <div class="eyebrow">— Ready when you are</div>
+          <h2>Bring us your backlog.</h2>
+          <p>
+            Tell us what you're trying to process — or what you wish ran on
+            its own. We'll come back with a plan and a price.
+          </p>
+          <div class="cta__buttons">
+            <a class="btn btn--primary btn--lg" href="mailto:hello@nexvo.ai">Start a project →</a>
+            <a class="btn btn--ghost btn--lg" href="#services">See services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="scroll-anchor-final" aria-hidden="true"></div>
+
+    <footer class="footer">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Nexvo" />
+        <span>NEXVO</span>
+      </div>
+      <div class="footer__meta">© <span id="year"></span> Nexvo · AI Automation</div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

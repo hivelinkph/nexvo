@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Administrator/.claude/**)",
+      "Bash(mv Skills _skills_tmp)",
+      "Bash(mv _skills_tmp skills)",
+      "PowerShell(Rename-Item *)",
+      "Bash(python *)",
+      "Bash(PYTHONIOENCODING=utf-8 python *)",
+      "WebFetch(domain:aiautomationsociety.ai)",
+      "Bash(curl -s -A \"Mozilla/5.0\" https://aiautomationsociety.ai/ -o /c/temp/ais.html)",
+      "Read(//c/temp/**)",
+      "Bash(curl -s -A \"Mozilla/5.0\" https://aiautomationsociety.ai/assets/index-DghuoeAX.js -o /c/temp/ais.js)",
+      "Bash(curl -s -A \"Mozilla/5.0\" https://aiautomationsociety.ai/assets/index-DU4PK6CS.css -o /c/temp/ais.css)",
+      "Bash(grep -oE \"perspective[^;}]{1,80}\" /c/temp/ais.css)",
+      "Bash(grep -oE \"\\(translateZ|rotateX|rotateY|matrix3d|preserve-3d\\)[^;}]{1,80}\" /c/temp/ais.css)",
+      "Bash(mkdir -p \"C:/AntiGravity/Nexvo/site/assets\")",
+      "Bash(cp \"C:/AntiGravity/Nexvo/Assets/Photos/logo.png\" \"C:/AntiGravity/Nexvo/site/assets/logo.png\")",
+      "Bash(cp \"C:/AntiGravity/Nexvo/Assets/Photos/Orb.png\" \"C:/AntiGravity/Nexvo/site/assets/orb.png\")",
+      "Bash(cp \"C:/AntiGravity/Nexvo/Assets/Photos/Sherilyn.png\" \"C:/AntiGravity/Nexvo/site/assets/sherilyn.png\")",
+      "Bash(cp \"C:/AntiGravity/Nexvo/Assets/Photos/Gemalyn.png\" \"C:/AntiGravity/Nexvo/site/assets/gemalyn.png\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:8765/)",
+      "Bash(curl -s -o /dev/null -w \"css=%{http_code}\\\\n\" http://localhost:8765/styles.css)",
+      "Bash(curl -s -o /dev/null -w \"js=%{http_code}\\\\n\" http://localhost:8765/app.js)",
+      "Bash(curl -s -o /dev/null -w \"orb=%{http_code}\\\\n\" http://localhost:8765/assets/orb.png)",
+      "Bash(curl -s -o /dev/null -w \"logo=%{http_code}\\\\n\" http://localhost:8765/assets/logo.png)",
+      "Bash(cmd *)",
+      "Bash(grep -oE \"className:\\\\s*\\\\\"[^\\\\\"]{1,80}\\\\\"\" /c/temp/ais.js)",
+      "Bash(grep -oE \"frames/[^\\\\\"',\\)\\\\s]{0,80}|[a-z_-]+frames?[a-zA-Z_]*\\\\.\\(png|jpg|webp\\)|frame[A-Z][a-zA-Z]*|[Ff]rameCount|totalFrames|currentFrame\" /c/temp/ais.js)",
+      "Bash(grep -oE \".{0,80}frames/frame-.{0,150}\" /c/temp/ais.js)",
+      "Bash(grep -oE \".{0,30}p1=.{1,1500}\" /c/temp/ais.js)",
+      "Bash(curl -s -o /dev/null -w \"html=%{http_code}\\\\nfirst=%{http_code}\\\\n\" http://localhost:8765/)",
+      "Bash(curl -s -o /dev/null -w \"first_frame=%{http_code}\\\\n\" http://localhost:8765/bg-frames/frame-0001.jpg)",
+      "Bash(curl -s -o /dev/null -w \"mid_frame=%{http_code}\\\\n\" http://localhost:8765/bg-frames/frame-0150.jpg)",
+      "Bash(curl -s -o /dev/null -w \"last_frame=%{http_code}\\\\n\" http://localhost:8765/bg-frames/frame-0300.jpg)",
+      "Bash(curl -s -o /dev/null -w \"html=%{http_code} bytes=%{size_download}\\\\n\" http://localhost:8765/)",
+      "Bash(curl -s -o /dev/null -w \"first=%{http_code} bytes=%{size_download}\\\\n\" http://localhost:8765/bg-frames/frame-0001.jpg)",
+      "Bash(curl -s -o /dev/null -w \"last=%{http_code} bytes=%{size_download}\\\\n\" http://localhost:8765/bg-frames/frame-0180.jpg)",
+      "Bash(curl -s -o /dev/null -w \"old_300=%{http_code}\\\\n\" http://localhost:8765/bg-frames/frame-0300.jpg)"
+    ]
+  }
+}
